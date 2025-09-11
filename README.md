@@ -11,11 +11,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gletzerg" alt="gletzerg" /></a> </p>
 
-- 🔭 I’m currently working on **Belum ada**
+- 🔭 I’m currently Studdying on SMKN 1 Balikpapan
 
 - 🌱 I’m currently learning **Laravel,React,JS,PHP**
-
-- 👯 I’m looking to collaborate on **Godvlan**
 
 - 💬 Ask me about **My hobby**
 
